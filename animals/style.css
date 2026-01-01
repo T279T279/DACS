@@ -1,0 +1,376 @@
+:root{
+  --green:#0d6a33;
+  --green-600:#0e7a3a;
+  --orange:#ea7a16;
+  --text:#1e1e1e;
+  --muted:#6b7280;
+  --container:1200px;
+}
+
+*{
+  box-sizing:border-box;
+}
+html,body{
+  margin:0;
+  padding:0;
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--text);
+}
+a{
+  color:inherit;
+  text-decoration:none;
+}
+img{
+  max-width:100%;
+  display:block;
+}
+.container{
+  max-width:var(--container);
+  margin-inline:auto;
+  padding-inline:20px;
+}
+
+.topbar{
+  background:var(--green);
+  color:#fff;
+  font-size:14px;
+}
+.topbar__inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding-block:6px;
+}
+.topbar__social{
+  display:flex;
+  gap:10px;
+}
+.topbar__social a{
+  opacity:.85;
+}
+.topbar__links{
+  list-style:none;
+  display:flex;
+  gap:16px;
+  margin:0;
+  padding:0;
+}
+.topbar__links li{
+  display:flex;
+  align-items:center;
+}
+.topbar__links a{
+  opacity:.9;
+}
+.topbar__links .lang a{
+  font-size:16px;
+}
+.topbar__links a:hover,
+.topbar__social a:hover{
+  opacity:1;
+}
+
+.header{
+  background:#fff;
+  border-bottom:1px solid #eee;
+}
+.header__inner{
+  display:flex;
+  align-items:center;
+  gap:24px;
+  height:88px;
+}
+.logo{
+  font-weight:900;
+  line-height:1;
+  display:block;
+  color:var(--green);
+  text-transform:uppercase;
+}
+.logo span{
+  display:block;
+  letter-spacing:.5px;
+}
+.nav ul{
+  display:flex;
+  gap:26px;
+  list-style:none;
+  margin:0;
+  padding:0;
+  align-items:center;
+}
+.nav a{
+  font-weight:600;
+}
+.nav a:hover{
+  color:var(--green);
+}
+.caret{
+  margin-left:6px;
+  font-size:12px;
+  color:var(--muted);
+}
+.actions{
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 18px;
+  border-radius:999px;
+  font-weight:700;
+  white-space:nowrap;
+  font-size:14px;
+  cursor:pointer;
+  border:none;
+}
+.btn-outline{
+  border:2px solid var(--green);
+  color:var(--green);
+  background:#fff;
+}
+.btn-outline:hover{
+  background:var(--green);
+  color:#fff;
+}
+.btn-solid{
+  background:var(--green);
+  color:#fff;
+}
+.btn-solid:hover{
+  background:var(--green-600);
+}
+.search{
+  border:none;
+  background:transparent;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.hero{
+  position:relative;
+  min-height:480px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  overflow:hidden;
+}
+.hero__bg{
+  position:absolute;
+  inset:0;
+  background-image:
+    linear-gradient(120deg,rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.pexels.com/photos/41957/otter-animal-baby-otter-little-otter-41957.jpeg?auto=compress&cs=tinysrgb&w=1600");
+  background-size:cover;
+  background-position:center;
+  filter:saturate(1.05);
+  transform:scale(1.02);
+}
+.hero__content{
+  position:relative;
+  z-index:1;
+  text-align:center;
+  padding:40px 16px;
+}
+.hero__title{
+  font-size:32px;
+  line-height:1.3;
+  margin:0 0 24px;
+  text-transform:uppercase;
+  font-weight:900;
+  letter-spacing:.8px;
+}
+.hero__cta{
+  background:var(--orange);
+  color:#fff;
+  border-radius:999px;
+  padding:16px 28px;
+  font-weight:800;
+}
+.hero__cta:hover{
+  filter:brightness(.95);
+}
+
+.section{
+  padding:48px 0;
+  color:var(--muted);
+  font-size:16px;
+}
+.nav ul li{
+  position: relative;
+}
+
+.has-dropdown .dropdown{
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  background: var(--green);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: none;        
+  z-index: 20;
+}
+
+.has-dropdown .dropdown li a{
+  display: block;
+  padding: 10px 16px;
+  color: #fff;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(255,255,255,.25);
+  white-space: nowrap;
+}
+
+.has-dropdown .dropdown li:last-child a{
+  border-bottom: none;
+}
+
+.has-dropdown .dropdown li a:hover{
+  background: #0e7a3a;   
+}
+
+.has-dropdown:hover .dropdown{
+  display: block;
+}
+
+
+@media (max-width:992px){
+  .nav{
+    display:none;
+  }
+  .header__inner{
+    height:72px;
+  }
+}
+@media (max-width:640px){
+  .topbar{
+    display:none;
+  }
+  .hero{
+    min-height:60vh;
+  }
+  .hero__title{
+    font-size:24px;
+  }
+}
+.animal-section {
+    margin-top: 40px;
+}
+
+.animal-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.animal-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 35px;
+}
+
+.animal-item {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.25s;
+}
+
+.animal-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.animal-img {
+    width: 100%;
+    height: 260px;
+    background: #ddd;
+    overflow: hidden;
+}
+
+.animal-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.animal-item h3 {
+    text-align: center;
+    padding: 18px 10px;
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #333;
+}
+
+
+@media (min-width: 768px) {
+    .animal-grid {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 30px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .animal-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.fab-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    background-color: #0d6a33; 
+    color: white;
+    padding: 12px 30px; 
+    border-radius: 50px; 
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 6px 20px rgba(13, 106, 51, 0.4);
+    text-decoration: none;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.fab-btn:hover {
+    background-color: #0e7a3a;
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 25px rgba(13, 106, 51, 0.5);
+}
+
+
+.fab-btn::before {
+    content: "+";
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: -2px;
+}
+.fab-btn.edit {
+    background-color: #ea7a16 !important; 
+    box-shadow: 0 6px 20px rgba(234, 122, 22, 0.4);
+}
+.fab-btn.edit:hover {
+    background-color: #d36a0e !important;
+    box-shadow: 0 10px 25px rgba(234, 122, 22, 0.6);
+}
+
+.fab-btn.edit::before {
+    content: "✎" !important; 
+    font-size: 18px;
+}
